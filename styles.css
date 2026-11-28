@@ -168,6 +168,7 @@ h3 {
 }
 
 .hero-text {
+  size: 0.5;
   max-width: 640px;
   font-size: 1.14rem;
   color: var(--muted);
@@ -373,6 +374,16 @@ h3 {
 .section-copy > p:last-of-type {
   margin-bottom: 22px;
 }
+.outdoors-grid {
+   
+    
+  display: flex;
+    justify-content: flex-start;
+}
+
+.section-copy {
+    text-align: middle;
+}
 
 .signature {
   display: inline-block;
@@ -425,13 +436,18 @@ h3 {
 }
 
 .eyebrow-light {
-  color: var(--yellow);
+    color: var(--yellow);
+    font-size: 0.6rem;
 }
 
 .academic-grid {
   align-items: start;
 }
-
+.haha {
+  text-align: center;
+  font-size: 2rem;
+  color: var(--red);
+}
 .section-red h2 {
   max-width: 700px;
 }
@@ -785,4 +801,7 @@ blockquote span {
   .footer-wrap {
     flex-direction: column;
   }
+
+
+
 }
